@@ -1,0 +1,19 @@
+{
+  "preset": "node-dev",
+  "tools": {
+    "allow": [],
+    "deny": []
+  },
+  "bash": {
+    "allow": [],
+    "deny": []
+  },
+  "mcp": {
+    "allow": [],
+    "deny": []
+  },
+  "webfetch": {
+    "allow": [],
+    "deny": []
+  }
+}
